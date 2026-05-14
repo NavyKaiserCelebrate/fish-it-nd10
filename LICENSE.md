@@ -1,4 +1,4 @@
-
+Download rivals Scripts vip for rivals, the best script available, featuring undetectable and unlimited stamina. This powerful tool ensures you have the upper hand in every match,
 
 
 
